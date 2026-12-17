@@ -122,7 +122,9 @@
       duration, distance, power, heart rate, cadence, and calories, for
       whichever activities you choose to sync. This is read from MyWhoosh
       and written to Garmin Connect; the app doesn't collect or retain it
-      anywhere beyond your device.<p>When 'Show ride map for GPX rides' is on (the default), the app includes route coordinates when it converts a GPX ride and uploads it to your Garmin Connect account. This includes GPX files you import manually. Turn the setting off to omit route coordinates from future GPX uploads.</p></li>
+      anywhere beyond your device.
+      <p>'Show ride map for GPX rides' is off unless you turn it on. While it is on, the app includes route coordinates when it converts a GPX ride and uploads it to your Garmin Connect account. This includes GPX files you import manually. Turn the setting off to omit route coordinates from future GPX uploads. A FIT file you import manually is uploaded as recorded, including any GPS route it contains; the import screen says so before you confirm.</p>
+    </li>
     <li><strong>App settings</strong> — which Garmin device model to
       present activities as (Garmin Connect requires activities to claim a
       real Garmin device before it will calculate Training Load and
@@ -134,8 +136,7 @@
   <ul>
     <li>Passwords and session tokens are written exclusively to your
       platform's secure, encrypted storage — Keychain on iOS/macOS,
-      encrypted <code>EncryptedSharedPreferences</code> (AndroidX
-      Security/Jetpack) on Android. If that secure storage is ever
+      Android Keystore-backed encrypted storage on Android. If that secure storage is ever
       unavailable, the app does not fall back to storing passwords in
       plain text — it drops them and asks you to re-enter them instead.</li>
     <li>Nothing is backed up off-device: Android backups are disabled for
