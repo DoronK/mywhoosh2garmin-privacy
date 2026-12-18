@@ -162,10 +162,10 @@
       credentials (not anything specific to you or this app).</li>
   </ul>
   <p>
-    All requests use HTTPS. The app does not use analytics, crash
-    reporting, advertising, or any other third-party SDK, and it does not
-    send your credentials or ride data to any server the developer operates
-    or controls.
+    All requests use HTTPS. The app does not automatically send analytics
+    or crash reports off your device. It does not use advertising,
+    analytics, or crash-reporting SDKs, and it does not send your credentials
+    or ride data to any server the developer operates or controls.
   </p>
   <p>
     The one exception is entirely your call: the Contact Support screen in
@@ -173,7 +173,10 @@
     background. Tapping it opens your own device's mail app, addressed to
     the developer's support inbox, with a short message (app version,
     platform, how many log entries there are, and your latest error) and
-    your connection logs from the last 72 hours attached as a text file. If
+    your connection logs from the last 72 hours attached as a text file.
+    The attached logs can include connection and sync events, app errors,
+    and stack traces from crashes. The developer only receives these logs
+    if you choose to send the email. If
     there was no activity in that time, the newest entries are attached
     instead. Nothing leaves your device until you tap Send in your mail
     app, and you can read the message, open the file, or remove it first.
